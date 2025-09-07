@@ -1,0 +1,1 @@
+Deploy this Next.js app on Vercel. Run npm install then npm run build and npm start for local testing. The AdSense script is preinstalled in pages/_document.js.
